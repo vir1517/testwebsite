@@ -8,10 +8,11 @@ export default {
     extend: {
       colors: {
         brand: {
-          dark: '#121212',
-          light: '#f8f9fa',
-          gold: '#d4af37',
-          gray: '#2c2c2c'
+          dark: '#0f172a',
+          light: '#f8fafc',
+          primary: '#0d9488',
+          secondary: '#fdf2f8',
+          gray: '#64748b'
         }
       },
       fontFamily: {

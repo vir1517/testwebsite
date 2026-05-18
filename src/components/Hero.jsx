@@ -1,78 +1,63 @@
 import React from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { ChevronRight, PlayCircle } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 const Hero = () => {
-  const { scrollY } = useScroll();
-  const y1 = useTransform(scrollY, [0, 1000], [0, 400]);
-  const opacity = useTransform(scrollY, [0, 500], [1, 0]);
-
   return (
-    <section className="relative h-screen flex items-center justify-center overflow-hidden bg-black">
-      {/* Background Image with Parallax */}
-      <motion.div 
-        className="absolute inset-0 z-0 w-full h-[120%]"
-        style={{ 
-          y: y1,
-          backgroundImage: 'url("https://lh3.googleusercontent.com/gps-cs-s/APNQkAEohUe9Su7L_TU9DFMZEnFA_F1JEu0zsrY96XHFs1gXfgDE31w1BID49ZqP-F-bgYG7MyDmKpbtDogQfwA_c2IE_Zff2hJPyweeD30cQQ4AjpaK6sa1QW89QYRRmoBN2H1-2w_GJToiEt8=s1600")',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center'
-        }}
-      >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black"></div>
-      </motion.div>
-
-      {/* Content */}
-      <motion.div 
-        style={{ opacity }}
-        className="relative z-10 text-center px-4 w-full max-w-6xl mx-auto mt-20"
-      >
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
+    <section className="relative min-h-screen pt-24 pb-12 lg:pt-0 lg:pb-0 flex items-center bg-white overflow-hidden">
+      <div className="max-w-[1400px] w-full mx-auto px-6 lg:px-12 flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-0">
+        
+        {/* Text Content - Left Side */}
+        <motion.div 
+          initial={{ opacity: 0, x: -30 }}
+          animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
-          className="backdrop-blur-md bg-black/20 p-6 sm:p-10 md:p-16 rounded-3xl border border-white/10 shadow-[0_0_100px_rgba(212,175,55,0.15)]"
+          className="w-full lg:w-5/12 flex flex-col justify-center relative z-10 py-10 lg:py-0"
         >
-          <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-brand-gold/30 bg-brand-gold/10 backdrop-blur-sm">
-            <span className="text-brand-gold tracking-widest uppercase text-[10px] sm:text-xs font-semibold">
-              Premium Interior & Real Estate Solutions • Greater Noida
-            </span>
-          </div>
+          <div className="w-12 h-[1px] bg-brand-primary mb-8 hidden lg:block"></div>
           
-          <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold text-white leading-[1.1] mb-6">
-            Sandesh <br className="hidden sm:block"/>
-            <span className="text-gradient drop-shadow-[0_0_20px_rgba(212,175,55,0.5)]">Interiors</span> <br className="block sm:hidden"/>
-            <span className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-gray-300 block mt-2 md:mt-4">& Real Estate</span>
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] font-display font-medium text-slate-900 leading-[1.05] tracking-tight mb-8">
+            Mira <br/>
+            <span className="italic text-slate-500 font-light">Aesthetic</span><br/>
+            Clinic.
           </h1>
           
-          <p className="text-gray-300 text-lg md:text-2xl max-w-3xl mx-auto mb-10 font-light leading-relaxed">
-            Premium interior design, general contracting, and real estate solutions. We transform spaces with unmatched craftsmanship.
+          <p className="text-slate-600 text-lg md:text-xl font-light leading-relaxed max-w-md mb-12">
+            State-of-the-art dermatological and aesthetic treatments in Noida. Experience personalized clinical care designed to enhance your natural beauty.
           </p>
           
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
+          <div className="flex flex-col sm:flex-row gap-6 items-start sm:items-center">
             <a 
-              href="https://wa.me/919811098071?text=Hi%20Sandesh%20Interiors,%20I%20would%20like%20to%20book%20a%20consultation." 
-              target="_blank" rel="noreferrer"
-              className="bg-brand-gold hover:bg-yellow-500 text-black px-6 py-4 sm:px-10 sm:py-5 rounded-full font-bold text-base sm:text-lg transition-all flex items-center gap-2 group w-full sm:w-auto justify-center hover:shadow-[0_0_30px_rgba(212,175,55,0.4)] hover:scale-105"
+              href="#consultation" 
+              className="bg-slate-900 text-white px-10 py-5 rounded-none hover:bg-brand-primary transition-colors duration-300 font-medium text-sm tracking-widest uppercase"
             >
-              Chat on WhatsApp
-              <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 group-hover:translate-x-1 transition-transform" />
+              Book Consultation
             </a>
             <a 
-              href="#portfolio" 
-              className="backdrop-blur-sm bg-white/5 border border-white/20 hover:bg-white/10 text-white px-6 py-4 sm:px-10 sm:py-5 rounded-full font-semibold text-base sm:text-lg transition-all w-full sm:w-auto justify-center flex items-center gap-3 hover:scale-105"
+              href="#services" 
+              className="text-slate-900 border-b border-slate-900 pb-1 font-medium text-sm uppercase tracking-widest hover:text-brand-primary hover:border-brand-primary transition-colors duration-300"
             >
-              <PlayCircle className="w-5 h-5 sm:w-6 sm:h-6 text-brand-gold" />
-              Watch Our Work
+              Explore Treatments
             </a>
           </div>
         </motion.div>
-      </motion.div>
 
-      {/* Glow Effects */}
-      <div className="absolute top-1/4 -left-1/4 w-1/2 h-1/2 bg-brand-gold/20 blur-[150px] rounded-full mix-blend-screen pointer-events-none"></div>
-      <div className="absolute bottom-0 right-0 w-1/2 h-1/2 bg-blue-900/20 blur-[150px] rounded-full mix-blend-screen pointer-events-none"></div>
+        {/* Image Content - Right Side */}
+        <motion.div 
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.2, ease: "easeOut", delay: 0.2 }}
+          className="w-full lg:w-7/12 h-[50vh] lg:h-screen relative"
+        >
+          <div className="absolute inset-0 lg:left-12 lg:top-28 lg:bottom-12 overflow-hidden bg-slate-100 rounded-3xl lg:rounded-none">
+            <img 
+              src="/images/hero.jpg" 
+              alt="Mira Aesthetic Clinic Interior" 
+              className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-[2s] ease-out"
+            />
+          </div>
+        </motion.div>
 
+      </div>
     </section>
   );
 };
