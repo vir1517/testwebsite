@@ -3,27 +3,27 @@ import { motion } from 'framer-motion';
 
 const projects = [
   {
-    title: "Modern Sliding Wardrobe",
-    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFwr0KeXB-fMszf47Z29EgOylLuqXTEMAQVcFrSVN6vVA4w9Pgdeoh4pE44EcjKX211AlrrITSRZsFn0IdRiuetby5Mak3wnmTWflcw_eb_vuJKt_SwRyLg6du6JRxVwVH3bXNa=s1600",
-    category: "Bedroom Design",
+    title: "Premium Living Space",
+    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG1v4UQCr3BWq6-s87aNS4-kgSPLSUP6HIKd1hBP9LsslJLUCipFW_nI7e7ApSzbU73LqCQHzPn4aFoTG8l-6AWrq5fT5xs-FRo-mkPURfcrMoTihCNZ3MECjhMS8m3ATusyJHITqcXyxFt=s1600",
+    category: "Living Room Design",
     colSpan: "md:col-span-2 lg:col-span-1"
   },
   {
-    title: "Premium Modular Kitchen",
-    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGjO3K_G6t2lBCDQ0aVKZuo4UQJtvsjkQ-H1Z1RYI-qkTr6oIHagNkgQ779_adt_VnH3hyZIG-CMy7poOrAo0-AaRScpf6jWXK_8sAmbloHisxy3hse8dbpnNjgp4EDpokSgoJg=s1600",
+    title: "Modern Modular Kitchen",
+    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHDcyNaVAKqo8BfYfWrCJGnDm1DTioFOsJtoim3kq07zYTOLl9dsZCCRtxkBAhK8INHo8tP4PPxFtCsQQowGTp8HKnGWBuGtHVNMkvvynW86ZOs2TtQM8oSxTqM_vA4ycCPdiSDCyJ3SJ6E=s1600",
     category: "Kitchen Design",
     colSpan: "md:col-span-1"
   },
   {
-    title: "Kids Bedroom Setup",
-    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEflPXSYetMObfI7xH74G9sgyG3Mqf7-PvsvJJCgkOC_EQvSxGE8Li_CK2pfPMsidr-m6LAqF4z5FHL3geQhERWZAPElYWs5O6NPCcvTBsoCvil2ImQQsmvSsDQadHIufGCV2Gw=s1600",
-    category: "Kids Room",
+    title: "Elegant Wall Panels",
+    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGEQq7ExTVurog73CRXwE1tmiHCs1VXeLJSc8lH3smJOCYsiTyYjcYzoa60NPKnQfLuF5ZUwE9zfMVhN3zQGccq2N4lL0Lo60piXVX_qMCurY2orNP1-Qz0fHtOdnmd3btDszQOWQ=s1600",
+    category: "Interior Accents",
     colSpan: "md:col-span-1"
   },
   {
-    title: "Custom Green Wardrobe",
-    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFDGD3igFDNn4ByHhifODnrbUeOZSd-ShKSRxKN8wR5j_8FRcqFpxPOgOO8bHogHjS_C1FTa8GDRr9xX48NvN2FN0BILVL-NztMoGl4V26Lysb6C3OsSvUVbzQLkY6OXVMQMh8=s1600",
-    category: "Storage Solutions",
+    title: "Custom Wooden Ceilings",
+    image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGziDhh0Le_Iw8lE_RrpVs7HtmrH_cwlKP1_ftXDELu6hywNxzIqAYyL1446O5Rz2zbdAGk2eB7-MO9fhCHU3dm2A08b8eHKI3EmxieCpYQvkO_D0HjaMQJx5tmy_gtWn0Bdy2qkWWxBwHA=s1600",
+    category: "Ceiling Design",
     colSpan: "md:col-span-2 lg:col-span-1"
   }
 ];
@@ -43,11 +43,10 @@ const Portfolio = () => {
             </h3>
           </div>
           <a 
-            href="https://www.youtube.com/@WoodonaInterior" 
-            target="_blank" rel="noreferrer" 
+            href="#consultation" 
             className="text-white hover:text-brand-gold font-semibold flex items-center gap-3 pb-2 border-b-2 border-brand-gold hover:border-white transition-all text-lg group"
           >
-            Watch on YouTube 
+            Book a Consultation 
             <span className="transform group-hover:translate-x-2 transition-transform">&rarr;</span>
           </a>
         </div>

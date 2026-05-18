@@ -1,14 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Home, Grid, LayoutTemplate, Sofa, PenTool, Lightbulb } from 'lucide-react';
+import { Home, Grid, LayoutTemplate, Hammer, Map, Layers } from 'lucide-react';
 
 const services = [
-  { icon: <Home className="w-8 h-8"/>, title: "Turnkey Interiors", desc: "Complete end-to-end interior solutions from planning to execution." },
-  { icon: <Grid className="w-8 h-8"/>, title: "Modular Kitchens", desc: "Modern, highly functional kitchens designed for the Indian culinary lifestyle." },
-  { icon: <LayoutTemplate className="w-8 h-8"/>, title: "Custom Wardrobes", desc: "Space-saving, aesthetically pleasing wardrobe designs built with premium materials." },
-  { icon: <Sofa className="w-8 h-8"/>, title: "Living Room Units", desc: "Elegant TV units, display cabinets, and luxurious living space optimizations." },
-  { icon: <Lightbulb className="w-8 h-8"/>, title: "False Ceilings", desc: "Architectural ceiling designs integrated with modern ambient lighting." },
-  { icon: <PenTool className="w-8 h-8"/>, title: "Mandir & Pooja Units", desc: "Serene, beautifully crafted spiritual spaces tailored to your home." }
+  { icon: <Home className="w-8 h-8"/>, title: "Interior Design", desc: "Residential and commercial interior design tailored to your specific needs." },
+  { icon: <Hammer className="w-8 h-8"/>, title: "Construction", desc: "General contracting and construction services with uncompromising quality." },
+  { icon: <Map className="w-8 h-8"/>, title: "Realty & Real Estate", desc: "Expert guidance in finding and acquiring the perfect property." },
+  { icon: <Grid className="w-8 h-8"/>, title: "Modular Kitchens", desc: "Modern, highly functional kitchens and custom almirahs." },
+  { icon: <LayoutTemplate className="w-8 h-8"/>, title: "Wall Panels & Louvers", desc: "Premium 3D panels, tor panels, and louvers for stunning accent walls." },
+  { icon: <Layers className="w-8 h-8"/>, title: "Flooring & Ceilings", desc: "LVT flooring tiles and intricate grid wooden ceiling designs." }
 ];
 
 const Services = () => {

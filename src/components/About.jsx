@@ -3,10 +3,10 @@ import { motion } from 'framer-motion';
 import { Award, Users, Star, CheckCircle } from 'lucide-react';
 
 const stats = [
-  { icon: <Users className="w-8 h-8 text-brand-gold"/>, value: "110K+", label: "Facebook Followers" },
-  { icon: <Award className="w-8 h-8 text-brand-gold"/>, value: "36.8K+", label: "YouTube Subs" },
-  { icon: <Star className="w-8 h-8 text-brand-gold"/>, value: "4.7/5", label: "Google Rating" },
-  { icon: <CheckCircle className="w-8 h-8 text-brand-gold"/>, value: "500+", label: "Projects Delivered" }
+  { icon: <CheckCircle className="w-8 h-8 text-brand-gold"/>, value: "10+", label: "Years Experience" },
+  { icon: <Award className="w-8 h-8 text-brand-gold"/>, value: "100%", label: "Quality Assurance" },
+  { icon: <Star className="w-8 h-8 text-brand-gold"/>, value: "5.0/5", label: "Google Rating" },
+  { icon: <Users className="w-8 h-8 text-brand-gold"/>, value: "500+", label: "Happy Clients" }
 ];
 
 const About = () => {
@@ -26,7 +26,7 @@ const About = () => {
           >
             <div className="aspect-[4/5] rounded-3xl overflow-hidden relative shadow-[0_0_50px_rgba(212,175,55,0.15)] group">
               <img 
-                src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAH8u-GsDm1C3gYA1CksYpVqdN3bRkRDMwxTKXfij2fnZj8EqUBcq2OrbwTGhdPtOvqLNa4DHaJbXK-MPhyH-Cza-lYyPe8aW77nnLcSBuOQluIhSIaDy_1GGjyo-VjOveaBZlOj=s1600" 
+                src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFP6y-LZqq6TWh-_VCbMpiLeUD023LNaTspwrO2opKrz_R_jt4vi88tiBr2fJaEg1pji81d85cuaOonkUTvrG-kTiF1bTCksXbRrLfH6XujI2Rg3IdIvRLABQItr9uDtCck7iSEccEwpu12=s1600" 
                 alt="Luxury Living Room Interior" 
                 className="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-1000"
               />
@@ -56,15 +56,15 @@ const About = () => {
             </div>
             
             <h3 className="text-4xl md:text-6xl font-display font-bold text-white mb-8 leading-tight">
-              Visionary Design by <br/> <span className="text-gradient">Vipin Rajput</span>
+              Visionary Design & <br/> <span className="text-gradient">Real Estate</span>
             </h3>
             
             <div className="space-y-6 text-gray-400 text-lg leading-relaxed mb-12">
               <p>
-                Based in Greater Noida, Woodona Interior is a premier turnkey home solutions company. We specialize in creating bespoke, luxurious, and highly functional spaces tailored to your lifestyle.
+                Based in Greater Noida, Sandesh Interiors & Real Estate is a premier turnkey home solutions and real estate company. We specialize in creating bespoke, luxurious, and highly functional spaces.
               </p>
               <p>
-                From concept to execution, our expert team ensures a seamless journey, bringing your dream home to reality with unmatched quality and precision.
+                From interior design and modular kitchens to general contracting and realty services, our expert team ensures a seamless journey, bringing your dream home to reality with unmatched quality and precision.
               </p>
             </div>
 

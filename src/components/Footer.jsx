@@ -11,17 +11,18 @@ const Footer = () => {
           
           {/* Brand Col */}
           <div className="lg:col-span-1">
-            <h2 className="text-3xl font-display font-bold text-white mb-6 tracking-wide">
-              Woodona <span className="text-brand-gold">Interior</span>
+            <h2 className="text-3xl sm:text-4xl font-display font-bold text-white mb-6 tracking-wide leading-tight">
+              Sandesh <span className="text-brand-gold">Interiors</span> <br/>
+              <span className="text-xl sm:text-2xl text-gray-400">& Real Estate</span>
             </h2>
             <p className="text-gray-400 mb-8 text-base leading-relaxed font-light">
-              Premium turnkey home solutions crafted to perfection. Making your dream spaces a reality with unmatched quality and trust.
+              Premium turnkey home solutions, construction, and real estate services. Making your dream spaces a reality.
             </p>
             <div className="flex gap-4">
-              <a href="https://www.facebook.com/woodonainterior/" target="_blank" rel="noreferrer" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-brand-gold hover:text-black hover:scale-110 transition-all duration-300">
+              <a href="#" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-brand-gold hover:text-black hover:scale-110 transition-all duration-300">
                 <Facebook className="w-5 h-5" />
               </a>
-              <a href="https://www.youtube.com/@WoodonaInterior" target="_blank" rel="noreferrer" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-brand-gold hover:text-black hover:scale-110 transition-all duration-300">
+              <a href="#" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-brand-gold hover:text-black hover:scale-110 transition-all duration-300">
                 <Youtube className="w-5 h-5" />
               </a>
               <a href="#" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-brand-gold hover:text-black hover:scale-110 transition-all duration-300">
@@ -45,11 +46,11 @@ const Footer = () => {
           <div>
             <h4 className="text-white font-bold mb-6 uppercase tracking-widest text-sm border-b border-brand-gold/30 pb-3 inline-block">Services</h4>
             <ul className="space-y-4 text-base font-light text-gray-400">
-              <li>Turnkey Interiors</li>
+              <li>Interior Design</li>
+              <li>Construction Services</li>
+              <li>Realty & Real Estate</li>
               <li>Modular Kitchens</li>
-              <li>Custom Wardrobes</li>
-              <li>False Ceiling & Lighting</li>
-              <li>Living Room Design</li>
+              <li>Wall Panels & Louvers</li>
             </ul>
           </div>
 
@@ -59,15 +60,15 @@ const Footer = () => {
             <ul className="space-y-5 text-base font-light">
               <li className="flex items-start gap-4 text-gray-400">
                 <MapPin className="w-6 h-6 text-brand-gold shrink-0" />
-                <span className="leading-relaxed">Sector 16C, Gaur City 2, Greater Noida West</span>
+                <span className="leading-relaxed">H-12, Block H, Industrial Area, Surajpur Site 4, Greater Noida, UP 201315</span>
               </li>
               <li className="flex items-center gap-4 text-gray-400">
                 <Phone className="w-6 h-6 text-brand-gold shrink-0" />
-                <span>+91 85059 96666</span>
+                <span>+91 98110 98071</span>
               </li>
               <li className="flex items-center gap-4 text-gray-400">
                 <Mail className="w-6 h-6 text-brand-gold shrink-0" />
-                <span>woodonainteriors@gmail.com</span>
+                <span>info@sandeshinteriors.com</span>
               </li>
             </ul>
           </div>
@@ -75,7 +76,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-gray-500 font-light">
-          <p>&copy; {new Date().getFullYear()} Woodona Interior. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Sandesh Interiors & Real Estate. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
