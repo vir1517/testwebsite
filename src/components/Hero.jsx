@@ -31,7 +31,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
-          className="backdrop-blur-md bg-black/20 p-10 md:p-16 rounded-3xl border border-white/10 shadow-[0_0_100px_rgba(212,175,55,0.15)]"
+          className="backdrop-blur-md bg-black/20 p-6 sm:p-10 md:p-16 rounded-3xl border border-white/10 shadow-[0_0_100px_rgba(212,175,55,0.15)]"
         >
           <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-brand-gold/30 bg-brand-gold/10 backdrop-blur-sm">
             <span className="text-brand-gold tracking-widest uppercase text-[10px] sm:text-xs font-semibold">
@@ -49,20 +49,20 @@ const Hero = () => {
             Premium interior design, general contracting, and real estate solutions. We transform spaces with unmatched craftsmanship.
           </p>
           
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <a 
               href="https://wa.me/919811098071?text=Hi%20Sandesh%20Interiors,%20I%20would%20like%20to%20book%20a%20consultation." 
               target="_blank" rel="noreferrer"
-              className="bg-brand-gold hover:bg-yellow-500 text-black px-10 py-5 rounded-full font-bold text-lg transition-all flex items-center gap-2 group w-full sm:w-auto justify-center hover:shadow-[0_0_30px_rgba(212,175,55,0.4)] hover:scale-105"
+              className="bg-brand-gold hover:bg-yellow-500 text-black px-6 py-4 sm:px-10 sm:py-5 rounded-full font-bold text-base sm:text-lg transition-all flex items-center gap-2 group w-full sm:w-auto justify-center hover:shadow-[0_0_30px_rgba(212,175,55,0.4)] hover:scale-105"
             >
               Chat on WhatsApp
-              <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
+              <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 group-hover:translate-x-1 transition-transform" />
             </a>
             <a 
               href="#portfolio" 
-              className="backdrop-blur-sm bg-white/5 border border-white/20 hover:bg-white/10 text-white px-10 py-5 rounded-full font-semibold text-lg transition-all w-full sm:w-auto justify-center flex items-center gap-3 hover:scale-105"
+              className="backdrop-blur-sm bg-white/5 border border-white/20 hover:bg-white/10 text-white px-6 py-4 sm:px-10 sm:py-5 rounded-full font-semibold text-base sm:text-lg transition-all w-full sm:w-auto justify-center flex items-center gap-3 hover:scale-105"
             >
-              <PlayCircle className="w-6 h-6 text-brand-gold" />
+              <PlayCircle className="w-5 h-5 sm:w-6 sm:h-6 text-brand-gold" />
               Watch Our Work
             </a>
           </div>
@@ -73,16 +73,6 @@ const Hero = () => {
       <div className="absolute top-1/4 -left-1/4 w-1/2 h-1/2 bg-brand-gold/20 blur-[150px] rounded-full mix-blend-screen pointer-events-none"></div>
       <div className="absolute bottom-0 right-0 w-1/2 h-1/2 bg-blue-900/20 blur-[150px] rounded-full mix-blend-screen pointer-events-none"></div>
 
-      {/* Scroll Indicator */}
-      <motion.div 
-        className="absolute bottom-10 left-1/2 -translate-x-1/2"
-        animate={{ y: [0, 15, 0] }}
-        transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
-      >
-        <div className="w-8 h-14 border-2 border-white/30 rounded-full flex justify-center p-1.5 backdrop-blur-sm bg-white/5">
-          <div className="w-1.5 h-3 bg-brand-gold rounded-full"></div>
-        </div>
-      </motion.div>
     </section>
   );
 };

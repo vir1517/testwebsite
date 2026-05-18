@@ -68,16 +68,16 @@ const About = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               {stats.map((stat, idx) => (
-                <div key={idx} className="backdrop-blur-md bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-brand-gold/50 hover:bg-white/10 transition-all duration-300 transform hover:-translate-y-1">
-                  <div className="flex items-center gap-4 mb-3">
-                    <div className="p-3 bg-brand-gold/10 rounded-xl">
+                <div key={idx} className="backdrop-blur-md bg-white/5 p-4 sm:p-6 rounded-2xl border border-white/10 hover:border-brand-gold/50 hover:bg-white/10 transition-all duration-300 transform hover:-translate-y-1">
+                  <div className="flex items-center gap-4 mb-2 sm:mb-3">
+                    <div className="p-2 sm:p-3 bg-brand-gold/10 rounded-xl">
                       {stat.icon}
                     </div>
-                    <div className="text-3xl font-bold text-white">{stat.value}</div>
+                    <div className="text-2xl sm:text-3xl font-bold text-white">{stat.value}</div>
                   </div>
-                  <div className="text-sm text-gray-400 font-medium">{stat.label}</div>
+                  <div className="text-xs sm:text-sm text-gray-400 font-medium">{stat.label}</div>
                 </div>
               ))}
             </div>

@@ -35,7 +35,7 @@ const Portfolio = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-20 gap-6 md:gap-8">
           <div className="max-w-3xl">
             <h2 className="text-brand-gold tracking-widest uppercase text-sm font-semibold mb-4">Our Portfolio</h2>
             <h3 className="text-5xl md:text-6xl font-display font-bold text-white leading-tight">
